@@ -2,7 +2,7 @@ The default graphical user interface in Droidian is [Phosh](https://phosh.mobi/)
 
 These graphical shells rely on different software stack under the hood, and provide both different user experience and different default choice of apps.
 
-## Phosh
+## Choosing Phosh
 
 Phosh is the default GUI for Droidian, and therefore it is well tested and contains more bugfixes related  to the Droidian adaptation. It is a recommended choice for new users. 
 
@@ -21,7 +21,7 @@ Phosh is the default GUI for Droidian, and therefore it is well tested and conta
 
 Also, it would be a wise choice to back up all valuable data and configuration files before switching the GUI. 
 
-## Plasma mobile
+## Choosing Plasma mobile
 
 Plasma Mobile GUI has experimental status in Droidian, which means that it may have (and highly probably has!) bugs, and is generally less polished from the Droidian adaptation point of view.
 

@@ -2,7 +2,7 @@ Being based on Debian, Droidian follows it's rolling release scheme with stable 
 
 During the development, the **next** version of Droidian will be declared as as stable with the appropriate version numbers increment. In context of the previous example, **current** should become **102**, while the new **next** version should probably get version number **103**.
 
-## "current" (stable version)
+## The "current" (stable version)
 
 The **current** Droidian version generally follows approach of the **stable** Debian release channel.
 
@@ -12,7 +12,7 @@ The **current** version images for all supported phones are available under the 
 
 Packages updates for **current** release channel come not too often; they may cover security issues and some bug fixes, but stick to the software versions frozen when the previous "next" had turned into "current".
 
-## "next" (development version)
+## The "next" (development version)
 
 The **next** version mimics the Debian Unstable version (the one which always has the codename "Sid"). If follows the rolling release model, which means packages are updated all the time (and the same is true for bugs and bugfixes). 
 

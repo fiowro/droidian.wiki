@@ -40,6 +40,9 @@ Plasma Mobile GUI has experimental status in Droidian, which means that it may h
 
 Also, it would be a wise choice to back up all valuable data and configuration files before switching the GUI. 
 
+> [!NOTE]
+> If you are reverting to Phosh after trying Plasma Mobile, you may also be interested in removing apps which were automatically installed with the switch. In this case, check the apt history, `/var/log/apt/history.log`, for the names of the appropriate packages.
+
 ## Screen gestures
 
 Both **Phosh** and **Plasma Mobile** heavily rely on touch gestures. 

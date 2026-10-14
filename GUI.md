@@ -20,7 +20,11 @@ Phosh is the default GUI for Droidian, and therefore it is well tested and conta
 > [!WARNING]
 > It is much safer to switch GUI with `apt` when you [have working SSH connection set up](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-connect-via-ssh) - just in case your previous GUI becomes non-responding during the switch, or if the switch goes wrong due to some existing customizations, causing Phosh malfunction after the reboot.
 
-Also, it would be a wise choice to back up all valuable data and configuration files before switching the GUI. 
+Also, it would be a wise choice to backup all valuable data and configuration files before switching the GUI. 
+
+> [!NOTE]
+> When you are reverting to Phosh after trying Plasma Mobile, you may also be interested in removing apps which were automatically installed with the switch. In this case, check the apt history, `/var/log/apt/history.log`, for the names of the appropriate packages.
+
 
 ## Choosing Plasma mobile
 
@@ -40,9 +44,6 @@ Plasma Mobile GUI has experimental status in Droidian, which means that it may h
 > It is much safer to switch GUI with `apt` when you [have working SSH connection set up](https://github.com/droidian/droidian/wiki/Some-useful-tips-and scripts#how-to-connect-via-ssh) - just in case your previous GUI becomes non-responding during the switch, or Plasma Mobile will not operate properly after the reboot.
 
 Also, it would be a wise choice to back up all valuable data and configuration files before switching the GUI. 
-
-> [!NOTE]
-> If you are reverting to Phosh after trying Plasma Mobile, you may also be interested in removing apps which were automatically installed with the switch. In this case, check the apt history, `/var/log/apt/history.log`, for the names of the appropriate packages.
 
 ## Screen gestures
 

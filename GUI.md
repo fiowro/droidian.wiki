@@ -14,7 +14,7 @@ Phosh is the default GUI for Droidian, and therefore it is well tested and conta
 
     ```bash
     sudo apt install droidian-phosh-full
-    sudo apt purge plasma-mobile* droidian-quirks-plamo-fw
+    sudo apt purge plasma-mobile* droidian-quirks-plamo-wf
     ```
 
 > [!WARNING]
